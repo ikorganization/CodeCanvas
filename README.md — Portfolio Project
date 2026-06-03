@@ -1,0 +1,22 @@
+
+---
+
+# 9. README.md — Portfolio Project
+
+```md
+# Portfolio Website
+
+Personal portfolio showcasing projects and skills.
+
+## Sections
+
+- About
+- Projects
+- Skills
+- Contact
+
+## Run
+
+```bash
+npm install
+npm run dev
