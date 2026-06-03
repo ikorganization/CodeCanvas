@@ -1,0 +1,14 @@
+
+---
+
+# 10. README.md — Docker Project
+
+```md
+# Dockerized Application
+
+Application packaged with Docker.
+
+## Build
+
+```bash
+docker build -t app .
